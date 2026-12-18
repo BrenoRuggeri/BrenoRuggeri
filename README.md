@@ -1,21 +1,18 @@
 ![hi, i’m](https://github.com/user-attachments/assets/b7c4b3eb-3cb1-433c-a800-f77a9dd91f1e)
 
-<h1 align="left">💻 Estudante de Ciência da Computação | Backend</h1>
 
 <h4 align="left">
-Olá! Meu nome é <b>Breno Ruggeri</b>, sou estudante de <b>Ciência da Computação</b> (4º semestre) em busca de oportunidades na área de <b>desenvolvimento backend</b>.  
+<br>
+Olá! Meu nome é <b>Breno</b>, sou estudante de <b>Ciência da Computação (5º semestre) e estagiário de Engenharia de Software.</b> <br>
 Foco meus estudos principalmente em <b>Java</b>, <b>Spring Boot</b> e <b>SQL/PostgreSQL</b>, buscando sempre aplicar boas práticas de arquitetura e estruturas de dados nos meus projetos.  
 Mantenho também um <b>homelab</b> pessoal em Ubuntu Server, onde estudo e experimento conceitos de infraestrutura (Linux, Docker, redes) fora da faculdade.  
 Este repositório reúne os projetos e habilidades que venho construindo ao longo dessa jornada. 🚀
 </h4>
 
 <div align="left">
+
   <a href="https://www.linkedin.com/in/brenoruggeri/" target="_blank">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="45" alt="linkedin logo"  />
-  </a>
-  <a href="https://github.com/BrenoRuggeri" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=GitHub&logo=github&label=&color=181717&logoColor=white&labelColor=&style=for-the-badge" height="45" alt="github logo"  />
-  </a>
 </div>
 
 ## 🧩 Stack Técnica
